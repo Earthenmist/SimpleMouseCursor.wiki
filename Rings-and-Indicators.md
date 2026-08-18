@@ -78,7 +78,11 @@ Depending on your class and specialisation, this could include resources such as
 * Focus
 * Other primary power types
 
-The ring fills or empties as your available power changes.
+The ring fills or empties as your available power changes.  
+
+By default, the Power ring uses its normal blue colour.
+
+Enable **Use Power Type Color for Power Ring** in the addon settings if you want the ring to match your character's current primary resource, such as Mana, Rage, Energy, or another power type.  
 
 ### Health and Power
 
